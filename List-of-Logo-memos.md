@@ -40,3 +40,5 @@
 | 37 | Dec 76 | Goldstein | [The Computer as Coach: An Athletic Paradigm for Intellectual Education](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-389.pdf)
 | 38 | | Miller, Goldstein | Issues in a Computational Theory of Design
 | 39 | Oct 76 | Rowe | [Grammar as a Programming Language](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-391.pdf)
+| 40 | Nov 76 | Lawler | [Pre-Readers' Concepts of the English Word](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-395.pdf)
+| 41 | Dec 76 | Solomon | [Teaching the Computer to Add: An Example of Problem-Solving in an Anthropomorphic Computer Culture](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-396.pdf)
