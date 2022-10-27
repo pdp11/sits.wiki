@@ -36,3 +36,7 @@
 | 33 | Dec 76 | Miller, Goldstein | [SPADE: A Grammar Based Editor for Planning and Debugging Programs](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-386.pdf)
 | 34 | Dec 76 | Goldstein, Miller | [Structured Planning and Debugging: A Linguistic Theory of Design](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-387.pdf)
 | 35 | Dec 76 | Miller, Goldstein | [PAZATN: A Linguistic Approach to Automatic Analysis of Elementary Programming Protocols](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-388.pdf)
+| 36 | Oct 76 | Stansfield, Carr, Goldstein | [Wumpus Advisor 1: A First Implementation Program that Tutors Logical and Probabilistic Reasoning Skills](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-381.pdf)
+| 37 | Dec 76 | Goldstein | [The Computer as Coach: An Athletic Paradigm for Intellectual Education](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-389.pdf)
+| 38 | | Miller, Goldstein | Issues in a Computational Theory of Design
+| 39 | Oct 76 | Rowe | [Grammar as a Programming Language](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-391.pdf)
