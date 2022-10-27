@@ -48,3 +48,4 @@
 | 45 | May 77 | Carr | [Wusor II: A Computer Aided Instruction Program with Student Modeling Capabilities](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-417.pdf)
 | 46 | Apr 77 | Abelson, Goldenberg | [Teacher's Guide for Computational Models of Animal Behavior](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-432.pdf)
 | 47 | Sep 77 | diSessa | [On "Learnable" Representations of Knowledge: A Meaning for the Computational Metaphor](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-441.pdf)
+| 48 | Jun 78 | Papert, Abelson, Bamberger, diSessa, Weir, Watt | [Interim Report of the LOGO Project in the Brookline Public Schools](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-484.pdf)
