@@ -44,6 +44,7 @@
 | 41 | Dec 76 | Solomon | [Teaching the Computer to Add: An Example of Problem-Solving in an Anthropomorphic Computer Culture](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-396.pdf)
 | 42 | Dec 76 | Bamberger | [Capturing Intuitive Knowledge in Procedural Description](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-398.pdf)
 | 43 | Dec 76 | Bamberger | [Development of Musical Intelligence II: Children's Representation of Pitch Relations](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-401.pdf)
-| 44 | | |
+| 44 | Feb 77 | Goldstein, Grimson | Annotated Production Systems: A Model for Skill Acquisition
 | 45 | May 77 | Carr | [Wusor II: A Computer Aided Instruction Program with Student Modeling Capabilities](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-417.pdf)
 | 46 | Apr 77 | Abelson, Goldenberg | [Teacher's Guide for Computational Models of Animal Behavior](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-432.pdf)
+| 47 | Sep 77 | diSessa | [On "Learnable" Representations of Knowledge: A Meaning for the Computational Metaphor](http://www.bitsavers.org/pdf/mit/ai/aim/AIM-441.pdf)
